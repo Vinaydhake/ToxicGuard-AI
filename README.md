@@ -1,7 +1,7 @@
 # 🛡️ ToxicGuardAI
 
 **Explainable multilingual toxic comment detection using BERT + XAI + Generative AI**
-English · हिन्दी (Hindi) · Hinglish (code-mixed) — NLP course project
+English · हिन्दी (Hindi) · Hinglish (code-mixed)
 
 ToxicGuardAI takes a comment and:
 
@@ -9,17 +9,6 @@ ToxicGuardAI takes a comment and:
 2. **Categorises** it into 6 classes: toxic, severe toxic, obscene, threat, insult, identity hate,
 3. **Explains** the decision with Integrated Gradients, Occlusion and LIME, checks the explanation's faithfulness with ERASER metrics, and adds an LLM-written explanation,
 4. Adds sentiment, information extraction, topic modelling, language ID, translation and a detoxified rewrite.
-
----
-
-## 📋 Rubric mapping (Project Demonstration, 30 marks)
-
-| # | Criterion | CO | Marks | Implementation | Where to show it |
-|---|---|---|---|---|---|
-| 1 | Text extraction, preprocessing, cleaning & vectorisation | CO1 | 7 | Reads CSV/XLSX/TXT/PDF/JSON · 8-step cleaning with an audit trail · Hinglish spelling normalisation · EN+HI stop-words · TF-IDF (sparse) · BERT WordPiece (dense) | App: **NLP Pipeline** and **Batch** tabs · Notebook §1–3 |
-| 2 | Sentiment analysis & information extraction, implemented and evaluated | CO2 | 8 | Fine-tuned mBERT multi-label classifier · VADER sentiment · spaCy NER, identity gazetteer, target detection and regex IE · P/R/F1/ROC-AUC, confusion matrix, TF-IDF baseline | App: **Sentiment & IE** and **Model Performance** tabs · Notebook §4–7 |
-| 3 | Topic modelling / multilingual NLP with cloud AI services | CO3 | 7 | EN/HI/Hinglish language ID · Google Cloud Translation · translation-assisted ensemble · LDA (corpus model and per-batch) | App: **Multilingual & Topics** and **Batch** tabs · Notebook §8–9 |
-| 4 | GenAI/LLM application, prompt engineering, integration & demo | CO4 | 8 | Google Gemini (or Claude) with structured JSON output · zero-shot, few-shot and XAI-grounded prompts · detoxified rewrite re-scored by BERT · XAI↔LLM agreement score | App: **GenAI Insights** tab · Notebook §10 |
 
 ---
 
