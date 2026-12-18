@@ -1,4 +1,4 @@
-# 🛡️ ToxicGuardAI
+# 🛡️ Toxic Comment Detector using BERT
 
 **Explainable multilingual toxic comment detection using BERT + XAI + Generative AI**
 English · हिन्दी (Hindi) · Hinglish (code-mixed)
