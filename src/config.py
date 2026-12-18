@@ -11,7 +11,7 @@ from pathlib import Path
 ROOT_DIR = Path(__file__).resolve().parent.parent
 ARTIFACTS_DIR = ROOT_DIR / "artifacts"
 
-APP_NAME = "ToxicGuardAI"
+APP_NAME = "Toxic Comment Detetctor"
 APP_TAGLINE = "Explainable multilingual toxic comment detection with BERT + XAI + GenAI"
 
 # Jigsaw label schema used by both the fine-tuned model and the fallback model.
